@@ -1,0 +1,13 @@
+{
+  "name": "themartechresearch",
+  "displayName": "The Martech Research",
+  "version": "1.1.0",
+  "description": "Sourced records on marketing software from The Martech Research: shortlist and compare products, estimate costs and prepare sales calls. Includes templates for an ABM plan.",
+  "author": {
+    "name": "The Research HQ",
+    "email": "editors@theresearchhq.com"
+  },
+  "homepage": "https://themartechresearch.com/tools/mcp-server/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://themartechresearch.com/privacy/"
+}

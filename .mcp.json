@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "themartechresearch": {
+      "type": "http",
+      "url": "https://themartechresearch.com/mcp"
+    }
+  }
+}
